@@ -1,8 +1,7 @@
 from sklearn.linear_model import LogisticRegression
 
 def create_model():
-    model = LogisticRegression()
-    return model
+    return LogisticRegression()
 
 def train_model(model, X, y):
     model.fit(X, y)
@@ -10,3 +9,8 @@ def train_model(model, X, y):
 
 def get_weights(model):
     return model.coef_, model.intercept_
+
+def set_weights(model, coef, intercept):
+    model.coef_ = coef
+    model.intercept_ = intercept
+    return model
